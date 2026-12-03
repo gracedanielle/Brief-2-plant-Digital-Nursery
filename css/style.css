@@ -9,7 +9,7 @@ header img {
  
 .corps {
    background-image: URL("../vidéos/tomate.gif");
-   background-size: cover;
+   background-size:cover;
    background-repeat: no-repeat; 
    position: relative; 
    font-family: 'Times New Roman', Times, serif;  
