@@ -1,126 +1,168 @@
-*{
-   margin: 0;
-   padding:0;
+* {
+   margin: 6px;
+   padding: 0;
+   scroll-behavior: smooth;
 }
 
 header img {
    border-radius: 70px;
 }
- 
+
 .corps {
-   background-image: URL("../vidéos/tomate.gif");
-   background-size:cover;
-   background-repeat: no-repeat; 
-   position: relative; 
-   font-family: 'Times New Roman', Times, serif;  
+   background-image: URL("../image b2/tomate.gif");
+   background-size: cover;
+   background-repeat: no-repeat;
+   position: relative;
+   font-family: 'Times New Roman', Times, serif;
 }
 
-.etape{
-   margin-top: 100px;
+.titre {
+   color: white;
+   font-weight: bolder;
 }
-.nav-etape{
-   display:grid;
-   grid-template-areas:"select result";
-}
-select{
-   grid-area: select;
-}
-.result{
-   grid-area: result;
-}
-.titre{
-   color:white;
-   font-weight:bolder;
-}
+
 .texte {
    background-color: white;
-   opacity: 85%;
    color: black;
    position: relative;
    font-family: 'Times New Roman', Times, serif;
-   font: size 80px;
+   font-size: 20px;
    font-weight: bold;
 }
+
 .liste {
    list-style: none;
-   gap: 1rem;
+   gap: 10px;
+   color: black;
    display: flex;
-   background-color: white;
+   justify-content: space-between;
    background-size: 5px 30px;
    width: 1000px;
    height: 80px;
-   opacity: 60%;
-   border-radius: 20%;
+   background-color: white;
+   margin-left: 50px;
+   border-radius: 30px;
 }
-.liste a{
-   text-decoration: none;
-   margin: 5rem ;
-   font-size: xx-large;
-   color:black;
-   font-weight:bolder;
 
+.liste a {
+   text-decoration: none;
+   margin: 5rem;
+   font-size: xx-large;
+   color: black;
+   font-weight: bolder;
+   justify-content: center;
 }
-.logo{
+
+.liste a:hover {
+   color: yellowgreen;
+   box-shadow: black;
+   border-bottom: yellowgreen 5px solid;
+   transition: ease-out;
+}
+
+.logo {
    display: flex;
-   justify-content: space-between;
-   
+   justify-content: center;
 }
-.etape{
+
+.logo figure {
+   margin-right: 15rem;
+}
+
+.logo figcaption {
+   color: #75C196
+}
+
+#log {
+   background-color: #3F8A35;
+}
+
+.etape {
    background-color: #75C196;
-   border-radius: 15%;
+   border-radius: 30px;
    border: solid;
-   width:250px;
-   height:100px;
+   width: 250px;
+   height: 100px;
    font-size: x-large;
    margin-top: 100px;
 }
-.option{
+
+.option {
    align-items: center;
 }
 
-.grace{
+.illustration {
+   display: flex;
+   margin-top: 50px;
+}
+
+video {
+   border: 5px solid black;
+   margin-left: 50px;
+}
+
+.grace {
    background-image: URL("../image b2/tomate.avif");
    background-size: cover;
-   background-repeat: no-repeat; 
-   position: relative; 
+   background-repeat: no-repeat;
+   position: relative;
    font-family: 'Times New Roman', Times, serif;
+
 }
-.tete{
-   background-color:#3F8A35;
-   opacity: 9
-   0%;
-   color:white;
-   font-weight:bolder;
+
+#tete {
+   color: white;
+   font-weight: bolder;
    font-size: xx-large;
 }
+
+.partie {
+   background-color: #3F8A35;
+   opacity: 80%;
+}
+
+.ret {
+   text-decoration: none;
+   background-color: #3F8A35;
+   color: white;
+   margin-left: 1200px;
+   border-radius: 10px;
+}
+
 /*Le menu cliquable*/
-.etapes{
-   flex:1;
+.etapes {
+   display: flex;
+   justify-content: center;
    min-height: 0;
-   display:grid;
-   grid-template-columns: repeat(3, 1fr);
+   display: grid;
+   grid-template-columns: repeat(5, 1fr);
    gap: 35px;
    width: 60%;
    margin: 50px auto;
-   transition: transform 0.4s ease;
+   transition: transform 0.7s ease;
+
 }
-.etapes a{
+
+.etapes a {
    position: relative;
    border-radius: 25px;
    padding: 30px;
-   height: 130px;
+   width: 140px;
+   height: 120px;
    font-weight: bold;
    font-size: 25px;
    text-decoration: none;
-   color:#3D9132;
+   color: #3D9132;
    background-color: white;
    align-items: center;
 }
-.etapes a:hover{
 
+.etapes a:hover {
    transform: scale(1.05);
+   box-shadow: 0 0 70px darkgreen;
 }
-.fleche{
+
+.fleche {
    background-color: #3D9132;
    color: white;
    width: 50px;
@@ -135,87 +177,123 @@ select{
    right: 10px;
    font-size: 25px;
 }
-
-.tomate{
-   background-color: white;
+.tomate {
+   background-color: #e8f4e7;
    font-size: 25px;
+   font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
 }
+
 h2 {
    display: flex;
    justify-content: center;
    align-items: center;
    background-color: #3F8A35;
-   color:white;
+   color: white;
 }
 
 /*Le fichier contact*/
 .contact {
-   display:grid;
+   display: grid;
    grid-template-columns: repeat(5, 1fr);
-    gap: 25px;
-    margin-top: 15px;
-    padding: 20px;
-    background-color: #eaf4e5;
-    border-radius: 10px;
-    font-size: 20px;
+   gap: 25px;
+   margin-top: 15px;
+   padding: 20px;
+   background-color: #eaf4e5;
+   border-radius: 10px;
+   font-size: 20px;
 }
 
 .contact div {
-    display: flex;
-    align-items: center;
-    gap: 10px;
+   display: flex;
+   align-items: center;
+   gap: 8px;
 }
-.message input{
+
+.mesage {
+   opacity: 0;
+   transform: translateY(30px);
+   transition: opacity 1s ease, transform 1s ease;
+}
+
+/*apparition formulaire*/
+.message.active {
+   opacity: 1;
+   transform: translateY(0);
+}
+
+.message input {
    width: 200px;
    height: 50px;
    border-radius: 10px;
+   transition: 0.4s ease;
 }
-.message textarea{
+
+.message textarea {
    width: 200px;
    height: 150px;
    border-radius: 10px;
+   transition: 0.4s ease;
 }
-.message button{
+
+.message input:focus,
+.message textarea:focus {
+   border: 2px solid #3F8A35;
+   outline: none;
+   box-shadow: 0 0 8px #3F8A35;
+}
+
+.message button {
    width: 100px;
    height: 50px;
    border-radius: 10px;
    background-color: #3F8A35;
    color: white;
+   border: none;
+   cursor: pointer;
    transition: transform 0.4s ease;
 }
-no
-/*FOOTER*/
-.footer{
-   background-color: black;
-   color:white;
+
+/*animation au passage de la souris*/
+.message button:hover {
+   transform: scale(1.1);
 }
-.plant{
+
+/*FOOTER*/
+.footer {
+   background-color: black;
+   opacity: 70%;
+   color: white;
+}
+
+.plant {
    display: flex;
    justify-content: center;
+   font-size: large;
+}
+
+.lien {
    font-size: x-large;
 }
-.lien{
-   font-size: x-large;
-}
-.lien a{
+
+.lien a {
    background-color: green;
-   color:white;
-   text-decoration :none;
-   border-radius:30px;
+   color: white;
+   text-decoration: none;
+   border-radius: 30px;
 
 }
 
 /*ADAPTATION-ECRAN*/
-@media(max-width:600px){
-  .logo{
-   flex-direction: column;
-   gap: 10px;
-  }
-  .logo{
-   .logo ul{
-      justify-content: center;
-      gap:12px;
+@media(max-width:396px) {
+   .logo {
+      flex-direction: column;
+      gap: 10px;
    }
-  }
-}
 
+   .logo {
+      .logo ul {
+         justify-content: center;
+         gap: 12px;
+      }
+   }
+}

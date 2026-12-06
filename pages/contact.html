@@ -6,23 +6,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact</title>
     <link rel="stylesheet" href="../css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 
 <body>
-    <header class="logo">
-        <div>
+    <header class="logo" id="log">
+        <figure>
+            <img src="../image b2/logo b2.jpeg" alt="logo du site" width="144" height="144">
+            <figcaption>Plant Digital Nursery</figcaption>
+        </figure>
 
-            <figure>
-                <img src="../image b2/logo b2.jpeg" alt="logo du site" width="144" height="144">
-            </figure>
-            <p>Plant Digital Nursery</p><br><br>
-        </div>
 
         <nav>
             <ul class="liste">
-                <li><a href="../index.html">Accueil</a></li>
-                <li><a href="../pages/menu.html">Menu</a></li>
-                <li><a href="../pages/contact.html"> Contact</a></li>
+                <li><a href="../index.html">ACCUEIL</a></li>
+                <li><a href="../pages/menu.html">MENU</a></li>
+                <li><a href="../pages/contact.html"> CONTACT</a></li>
             </ul>
         </nav>
     </header>
@@ -50,8 +49,11 @@
             <div class="message">
                 <form>
                     <p>Envoyez-nous un message</p>
+                    <label>Email :</label>
                     <input type="text" id="email" placeholder="email"><br><br><br>
+                    <label>Message :</label>
                     <textarea id="message" placeholder="Votre message" height="100"></textarea><br><br>
+                    
                     <button type="submit">Envoyer</button>
                 </form>
             </div>
@@ -61,13 +63,19 @@
     <footer class="footer">
         <div class="lien">
             <a href="https://cnrada.org/fiche-technique/fiche-technique-de-la-tomate/">En savoir plus sur la pépinière
-                de tomate</a><br>
+                de tomate</a><br><br>
             <a
                 href="https://openknowledge.fao.org/server/api/core/bitstreams/f65c83bb-f7f5-42cb-b3ae-e14b49e7abfb/content">Voir
                 aussi</a>
         </div>
+        <div>
+            <p>Nos partenaires:</p>
+            <img src="../image b2/logo dfs.jpg" alt="logo de la dfs" width="120" height="120">
+            <img src="../image b2/logo ocp.jpg" alt="logo de la dfs" width="120" height="120">
+            <img src="../image b2/logo inp.jpeg" alt="logo de la dfs" width="120" height="120">
+        </div>
         <div class="plant">
-            <p>Copyright Plant Digital Nursery</p>
+            <p>&copy; Copyright Plant Digital Nursery.Tous droits réservés</p>
         </div>
 
     </footer>
