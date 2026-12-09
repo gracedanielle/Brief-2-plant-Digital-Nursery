@@ -9,9 +9,10 @@ liste.forEach(function (liste, index) {
 
 const element = liste[1];
 element.classList.toggle("navigation");
+element.classList.toggle("navigation");
 console.log(liste[1].classList.contains("navigation"));
 
-/*Ajouter un lien dans le footer*/
+/*Ajouter des attributs dans les liens du footer*/
 const grace = document.querySelector(".A");
 
 console.log(grace.getAttribute("href"));
@@ -30,16 +31,17 @@ gady.setAttribute("rel", "noopener noreferrer");
 
 const texte = document.querySelector(".texte");
 
-// Le texte est invisible au départ
+// Le texte est invisible au départ//
 texte.style.opacity = "0";
 texte.style.transform = "translateY(50px)";
 texte.style.transition = "opacity 2s ease, transform 2s ease";
 
-// Apparition progressive du texte
+// Apparition progressive du texte//
 setTimeout(function () {
   texte.style.opacity = "1";
   texte.style.transform = "translateY(0)";
 }, 500);
+
 
 /*PAGE ACCUEIL – Liste déroulante des étapes*/
 const selectEtape = document.querySelector(".etape");
